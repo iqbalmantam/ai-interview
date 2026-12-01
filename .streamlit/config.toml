@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#0369A1"
+backgroundColor = "#F3F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#102A43"
+borderColor = "#B6CADB"
+showWidgetBorder = true
+baseRadius = "0.5rem"
+baseFontSize = 16
+headingFont = "Lexend:https://fonts.googleapis.com/css2?family=Lexend:wght@500;600&display=swap"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
